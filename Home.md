@@ -15,4 +15,12 @@ line.P1Annotation = "P111111";
 vbxImage.AddShape(line);
 ```
 
+* 创建一个标注文本块
+```csharp
+TextBlock tb = new TextBlock(new PointF(100, 130), "文本块");
+tb.TextColor = Color.Orange;
+tb.TextSize = 16;
+vbxImage.AddShape(tb);
+```
+
 
